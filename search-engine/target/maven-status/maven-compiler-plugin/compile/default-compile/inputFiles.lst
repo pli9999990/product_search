@@ -1,0 +1,14 @@
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/controller/SearchController.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/service/AnswerService.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/service/OllamaService.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/config/AppConfig.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/model/SearchRequest.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/model/ErrorResponse.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/controller/GlobalExceptionHandler.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/service/EmbeddingService.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/model/SearchResult.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/model/AnswerResponse.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/model/SearchResponse.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/service/SearchService.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/config/OpenApiConfig.java
+/Users/philip/xm_project/search-engine/src/main/java/com/xm/search/SearchApplication.java

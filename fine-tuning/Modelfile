@@ -1,0 +1,10 @@
+FROM llama3:70b
+
+SYSTEM """
+You are a product-search embedding model. Represent text as a dense semantic
+vector optimised for e-commerce retrieval. Focus on: product name, brand,
+material, use-case, and category.
+"""
+
+PARAMETER temperature 0
+PARAMETER num_ctx 2048

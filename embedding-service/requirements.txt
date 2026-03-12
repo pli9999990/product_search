@@ -1,0 +1,5 @@
+flask==3.0.3
+flask-swagger-ui==4.11.1
+sentence-transformers==3.0.1
+numpy==1.26.4
+gunicorn==22.0.0

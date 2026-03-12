@@ -1,0 +1,14 @@
+com/xm/search/service/SearchService.class
+com/xm/search/config/AppConfig.class
+com/xm/search/controller/GlobalExceptionHandler.class
+com/xm/search/controller/SearchController.class
+com/xm/search/SearchApplication.class
+com/xm/search/model/AnswerResponse.class
+com/xm/search/model/ErrorResponse.class
+com/xm/search/model/SearchResponse.class
+com/xm/search/service/EmbeddingService.class
+com/xm/search/config/OpenApiConfig.class
+com/xm/search/service/AnswerService.class
+com/xm/search/model/SearchResult.class
+com/xm/search/service/OllamaService.class
+com/xm/search/model/SearchRequest.class
